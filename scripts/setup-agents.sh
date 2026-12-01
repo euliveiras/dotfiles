@@ -26,6 +26,7 @@ install_link() {
 }
 install_link coding/CODING_STANDARDS.md .config/ai/CODING_STANDARDS.md
 install_link coding/WORK_ITEM_STANDARDS.md .config/ai/WORK_ITEM_STANDARDS.md
+install_link codex/AGENTS.md .config/ai/AGENTS.md
 install_link codex/AGENTS.md .codex/AGENTS.md
 install_link opencode/AGENTS.md .config/opencode/AGENTS.md
 install_link claude/CLAUDE.md .claude/CLAUDE.md

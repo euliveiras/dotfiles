@@ -5,7 +5,7 @@
 As fontes únicas dos padrões pessoais são `coding/CODING_STANDARDS.md`
 e `coding/WORK_ITEM_STANDARDS.md` (cards, issues e tickets). Os arquivos
 de instruções globais de Codex, OpenCode, Claude Code e Oh My Pi apontam para
-os guias em `~/.config/ai/`. Os padrões específicos permanecem nos
+os guias em `~/.config/ai/`. O Claude Code importa o AGENTS.md global por `@~/.config/ai/AGENTS.md`, sem duplicar regras. Os padrões específicos permanecem nos
 repositórios dos projetos.
 
 Em macOS ou Linux, clone o repositório em um caminho permanente, por exemplo:
