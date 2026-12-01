@@ -5,3 +5,6 @@ Antes de escrever ou revisar código, leia `~/.config/ai/CODING_STANDARDS.md` e 
 
 ## Commits
 Siga Conventional Commits.
+
+## Unidades de trabalho
+Antes de criar ou revisar cards, issues ou tickets, leia `~/.config/ai/WORK_ITEM_STANDARDS.md`.

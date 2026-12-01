@@ -2,9 +2,10 @@
 
 ## Configuração de agentes de código
 
-A fonte única dos padrões pessoais é `coding/CODING_STANDARDS.md`. Os arquivos
+As fontes únicas dos padrões pessoais são `coding/CODING_STANDARDS.md`
+e `coding/WORK_ITEM_STANDARDS.md` (cards, issues e tickets). Os arquivos
 de instruções globais de Codex, OpenCode, Claude Code e Oh My Pi apontam para
-`~/.config/ai/CODING_STANDARDS.md`. Os padrões específicos permanecem nos
+os guias em `~/.config/ai/`. Os padrões específicos permanecem nos
 repositórios dos projetos.
 
 Em macOS ou Linux, clone o repositório em um caminho permanente, por exemplo:
