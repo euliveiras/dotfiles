@@ -7,6 +7,7 @@ do projeto; use seu julgamento para mudanças proporcionais ao problema.
 
 - Antes de escrever ou revisar código, leia `~/.config/ai/CODING_STANDARDS.md`.
 - Antes de criar ou revisar cards, issues ou tickets, leia `~/.config/ai/WORK_ITEM_STANDARDS.md`.
+- Antes de redigir mensagens de trabalho em meu nome, leia `~/.config/ai/COMMUNICATION_STANDARDS.md`.
 
 ## Fluxo de implementação
 
