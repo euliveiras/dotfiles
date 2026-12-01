@@ -13,3 +13,6 @@ when asked to generate a pr summary, it should have the following format:
 - in markdown format
 
 it should be sent via chat. dont generate a new file.
+
+## Padrões de código
+Antes de escrever ou revisar código, leia `~/.config/ai/CODING_STANDARDS.md` e aplique-o junto aos padrões e ADRs do projeto.

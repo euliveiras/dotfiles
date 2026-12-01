@@ -17,3 +17,8 @@ Depois da implementação:
 4. Liste os principais modos de falha, edge cases e riscos conhecidos.
 5. Destaque qualquer detalhe que o desenvolver precise compreender antes de realizar o merge.
 
+## Commits
+Siga Conventional Commits.
+
+## Padrões de código
+Antes de escrever ou revisar código, leia `~/.config/ai/CODING_STANDARDS.md` e aplique-o junto aos padrões e ADRs do projeto.
