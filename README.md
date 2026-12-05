@@ -26,3 +26,36 @@ autenticação, modelos, MCPs, sessões ou históricos.
 
 Para sincronizar alterações, faça commit e push de um dispositivo e `git pull`
 nos demais. Os symlinks passam a apontar para o conteúdo atualizado.
+
+## Janelas no macOS
+
+Hammerspoon muda o foco; Rectangle move e redimensiona a janela atual. Não requer
+AeroSpace, skhd, yabai nem mudanças no SIP.
+
+| Atalho | Ação |
+| --- | --- |
+| `Ctrl+Option+Cmd` + `h` / `j` / `k` / `l` | Focar à esquerda / abaixo / acima / à direita |
+| `Ctrl+Option` + `←` / `↓` / `↑` / `→` | Ocupar a metade correspondente da tela |
+| `Ctrl+Option` + `Return` | Maximizar sem entrar em tela cheia |
+| `Ctrl+Option` + `-` / `=` | Diminuir / aumentar |
+| `Ctrl+Option` + `Delete` (`⌫`) | Restaurar tamanho e posição |
+| `Ctrl+Option+Cmd` + `←` / `→` | Mover para o monitor anterior / seguinte |
+
+O foco segue a disposição das telas e considera as janelas dos Spaces em exibição.
+Sem janela na direção pedida, o foco não muda. Para trocar de Space, use o Mission Control.
+
+### Instalação no Air ou mini
+
+1. Instale os apps ausentes (`brew install --cask rectangle hammerspoon` em um Mac novo).
+   Encerre o Rectangle; se usar outro gerenciador global de janelas, encerre-o também.
+2. Na raiz deste checkout permanente, execute `bash scripts/setup-windows.sh`.
+   Ele vincula o `init.lua` e prepara a importação de **apenas** dez atalhos do Rectangle.
+   O caminho do backup das preferências anteriores e do `init.lua` substituído é impresso.
+3. Abra os dois apps, permita **Ajustes do Sistema → Privacidade e Segurança →
+   Acessibilidade** para ambos e habilite a abertura no login nas preferências dos apps.
+   Se o Hammerspoon já estava aberto, use **Reload Config**. Atualizações de Lua pedem
+   apenas um reload; para atualizar o perfil do Rectangle, repita os passos 2 e 3 com ele fechado.
+
+Para conferir: coloque duas janelas em metades opostas e alterne o foco com `h` e `l`.
+Com duas telas, mova uma janela para a outra tela e repita. Com dois Spaces, deixe
+uma janela apenas no Space inativo e confira que o foco não muda para ele.
