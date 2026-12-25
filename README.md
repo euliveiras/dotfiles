@@ -37,6 +37,8 @@ AeroSpace, skhd, yabai nem mudanças no SIP.
 | `Option esquerdo` + `h` / `j` / `k` / `l` | Focar à esquerda / abaixo / acima / à direita |
 | `Option esquerdo+Shift` + `h` / `j` / `k` / `l` | Posicionar a janela nas metades correspondentes |
 | `Option esquerdo+Return` | Maximizar sem entrar em tela cheia |
+| `Option esquerdo+Tab` | Alternar entre as janelas da tela no Space atual |
+| `Option esquerdo+Shift+Tab` | Alternar na ordem inversa |
 | `Ctrl+Option+Cmd` + `h` / `j` / `k` / `l` | Foco (atalhos anteriores preservados) |
 | `Ctrl+Option` + `←` / `↓` / `↑` / `→` | Ocupar a metade correspondente da tela |
 | `Ctrl+Option` + `Return` | Maximizar sem entrar em tela cheia |
@@ -45,7 +47,12 @@ AeroSpace, skhd, yabai nem mudanças no SIP.
 | `Ctrl+Option+Cmd` + `←` / `→` | Mover para o monitor anterior / seguinte |
 
 O foco segue a disposição das telas e considera as janelas dos Spaces em exibição.
-Sem janela na direção pedida, o foco não muda. Para trocar de Space, use o Mission Control.
+O foco direcional considera janelas encobertas. Se as janelas estiverem
+sobrepostas, mantenha o Option esquerdo pressionado e aperte Tab repetidamente
+para percorrer a lista estável de janelas, ou Shift+Tab para voltar. Soltar Option
+reinicia o ciclo. Nenhuma janela é redimensionada, e não há troca de Space.
+Sem janela na direção pedida, o foco direcional não muda. Para trocar de Space,
+use o Mission Control.
 
 ### Instalação no Air ou mini
 
