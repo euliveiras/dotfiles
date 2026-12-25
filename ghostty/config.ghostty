@@ -1,3 +1,9 @@
 macos-option-as-alt = left
 shell-integration-features = ssh-env,ssh-terminfo
 theme = Dracula
+
+# Envie sequências Alt+setas explícitas ao Zellij.
+keybind = alt+arrow_left=csi:1;3D
+keybind = alt+arrow_right=csi:1;3C
+keybind = alt+arrow_up=csi:1;3A
+keybind = alt+arrow_down=csi:1;3B

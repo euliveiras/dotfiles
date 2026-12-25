@@ -34,7 +34,10 @@ AeroSpace, skhd, yabai nem mudanças no SIP.
 
 | Atalho | Ação |
 | --- | --- |
-| `Ctrl+Option+Cmd` + `h` / `j` / `k` / `l` | Focar à esquerda / abaixo / acima / à direita |
+| `Option esquerdo` + `h` / `j` / `k` / `l` | Focar à esquerda / abaixo / acima / à direita |
+| `Option esquerdo+Shift` + `h` / `j` / `k` / `l` | Posicionar a janela nas metades correspondentes |
+| `Option esquerdo+Return` | Maximizar sem entrar em tela cheia |
+| `Ctrl+Option+Cmd` + `h` / `j` / `k` / `l` | Foco (atalhos anteriores preservados) |
 | `Ctrl+Option` + `←` / `↓` / `↑` / `→` | Ocupar a metade correspondente da tela |
 | `Ctrl+Option` + `Return` | Maximizar sem entrar em tela cheia |
 | `Ctrl+Option` + `-` / `=` | Diminuir / aumentar |
@@ -59,3 +62,12 @@ Sem janela na direção pedida, o foco não muda. Para trocar de Space, use o Mi
 Para conferir: coloque duas janelas em metades opostas e alterne o foco com `h` e `l`.
 Com duas telas, mova uma janela para a outra tela e repita. Com dois Spaces, deixe
 uma janela apenas no Space inativo e confira que o foco não muda para ele.
+
+### Atalhos do MacBook Air
+
+![Atalhos de janela, terminal e painéis](docs/hotkeys-macbook-air.png)
+
+O Option direito permanece reservado ao comportamento normal do teclado. No
+Ghostty, as sequências de `Alt+setas` são enviadas explicitamente para o Zellij
+(ele navega entre panes no modo normal). Recarregue o Ghostty com
+`Cmd+Shift+,`; não é preciso encerrar as sessões.
