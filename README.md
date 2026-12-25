@@ -63,7 +63,7 @@ Para conferir: coloque duas janelas em metades opostas e alterne o foco com `h` 
 Com duas telas, mova uma janela para a outra tela e repita. Com dois Spaces, deixe
 uma janela apenas no Space inativo e confira que o foco não muda para ele.
 
-### Atalhos do MacBook Air
+### Atalhos do macOS
 
 ![Atalhos de janela, terminal e painéis](docs/hotkeys-macbook-air.png)
 
